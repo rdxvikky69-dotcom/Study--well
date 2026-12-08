@@ -30,7 +30,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 </header>
 <main>
  <nav class="tabs" aria-label="Main navigation">
-  <button class="tab active" data-tab="home">Dashboard</button><button class="tab" data-tab="library">Digital Library</button><button class="tab" data-tab="focus">Focus Timer</button><button class="tab" data-tab="progress">My Progress</button>
+  <button class="tab active" data-tab="home">Dashboard</button><button class="tab" data-tab="library">Digital Library</button><button class="tab" data-tab="focus">Focus Timer</button><button class="tab" data-tab="progress">My Progress</button><button class="tab" data-tab="appblock">App Blocker</button>
  </nav>
  <section id="home" class="panel active">
   <div class="grid">
@@ -63,6 +63,18 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
    <div class="card span-6"><h2>🧠 Focus Mode</h2><p>Before starting, prepare your study space:</p>
     <label class="check"><input type="checkbox"> Turn on Do Not Disturb</label><label class="check"><input type="checkbox"> Keep only study materials open</label><label class="check"><input type="checkbox"> Put your phone away</label><label class="check"><input type="checkbox"> Keep water nearby</label>
     <div class="notice">Prototype limitation: this web app cannot freeze or block Instagram, YouTube, games or other apps. Actual app blocking needs a native Android app and user-granted permissions. For now, use Android Digital Wellbeing / Focus mode alongside this timer.</div>
+   </div>
+  </div>
+ </section>
+ <section id="appblock" class="panel">
+  <div class="grid">
+   <div class="card span-12"><h2>🔒 Smart App Blocking</h2><p class="muted">Choose distracting apps in the Study Well Android companion, then start a focus session. The companion can place a clear focus screen over the selected apps while your timer is active.</p>
+    <div class="notice">Android companion required: this website cannot inspect or block other apps. App blocking is not active from this web page.</div>
+    <h3 style="margin-top:18px">How it will work</h3>
+    <div class="item"><div><strong>1. Choose apps</strong><div class="small">Select apps such as social media, video and games on your Android phone.</div></div><span>📱</span></div>
+    <div class="item"><div><strong>2. Enable Focus service</strong><div class="small">Review the disclosure and enable the user-controlled Android service in Settings.</div></div><span>🔐</span></div>
+    <div class="item"><div><strong>3. Start a study session</strong><div class="small">Selected apps show a Study Well focus screen until the session ends or you stop it.</div></div><span>⏱️</span></div>
+    <div class="notice success">Your existing web dashboard, library and timer continue to work. The Android companion is a separate installable project and must be built before app blocking can be tested.</div>
    </div>
   </div>
  </section>
